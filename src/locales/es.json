@@ -1,0 +1,17 @@
+{
+  "read-more": "Leer más",
+  "unavailable-news": "El servicio de noticias no está disponible ahora.",
+  "authoring-phrase": {
+    "intro": "Hecho con",
+    "user": "utilizando",
+    "author": "por el Equipo de Desarrollo de {brand}"
+  },
+  "article": {
+    "share": "Compartir",
+    "copy-to-clipboard": "Copiar al portapapeles"
+  },
+    "footer": {
+    "powered-by": "Contenido proporcionado por",
+    "and": "y"
+    }
+}
